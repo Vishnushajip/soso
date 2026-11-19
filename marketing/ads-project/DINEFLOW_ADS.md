@@ -4,7 +4,16 @@ Same Meta setup as SOS Arena: ad account `1432751848521962` (vishnu.tech.ad),
 Page Vishnu.tech `1509305705590508`, Instagram @_vishnu.tech `17841427470506762`.
 Website: https://dineflowone.in/
 
-## Campaign 1: Instagram sellers in Kerala (launched 20 Nov 2026)
+## Campaign 1 v2: Instagram sellers in Kerala (LIVE, launched 20 Nov 2026)
+| Level | Name | ID |
+|---|---|---|
+| Campaign | DineFlow \| IG Sellers \| Kerala \| DM \| Rs600 \| v2 | `120248134238280658` |
+| Ad set | Kerala \| IG only \| 20+ (20-45) \| A+ \| DM | `120248134238690658` |
+| Ad | Reel \| Comment Demo For More Details | `120248134240210658` |
+- Correct post: `18136419170496807` ("Comment "Demo" For More Details #shopify #businesskerala").
+- Same settings as below. Status at launch: ACTIVE, ad IN_PROCESS, no errors.
+
+## Campaign 1 v1 (WRONG POST, paused, ₹0 spent; archive staged as an Ads Manager draft)
 | Level | Name | ID |
 |---|---|---|
 | Campaign | DineFlow \| IG Sellers \| Kerala \| DM \| Rs600 | `120248134181880658` |

@@ -1,0 +1,28 @@
+# DineFlow: Meta ads log
+
+Same Meta setup as SOS Arena: ad account `1432751848521962` (vishnu.tech.ad),
+Page Vishnu.tech `1509305705590508`, Instagram @_vishnu.tech `17841427470506762`.
+Website: https://dineflowone.in/
+
+## Campaign 1: Instagram sellers in Kerala (launched 20 Nov 2026)
+| Level | Name | ID |
+|---|---|---|
+| Campaign | DineFlow \| IG Sellers \| Kerala \| DM \| Rs600 | `120248134181880658` |
+| Ad set | Kerala \| IG only \| 20+ (20-45) \| A+ \| DM | `120248134182550658` |
+| Ad | Reel \| Comment DEMO \| DineFlow sellers | `120248134184510658` |
+
+- Audience: Instagram sellers (clothes, shoes, watches, accessories) taking orders
+  by DM + GPay without a website. The video is in Malayalam.
+- Boosted IG post `18121899859957600` (30s Reel, "Comment DEMO").
+- Objective: Engagement → **Instagram DM conversations** (button: Send message).
+- Location: **Kerala region key 1733** (verified "Kerala" on read-back). Instagram only:
+  Feed, Stories, Reels, Explore.
+- Age 20+ hard, 20–45 suggested, Advantage+ audience.
+- **Lifetime budget ₹600**, 20 Nov 18:00 → 24 Nov 18:00 IST (4 days, ₹150/day).
+- Launch status: all ACTIVE, ad IN_PROCESS (review), no errors.
+- Open issues at launch: the caption had ~35 unrelated hashtags (SOS, resume, travel);
+  a duplicate empty-caption Reel `18136419170496807` exists. Recommend editing and deleting.
+- Results: _to fill after 24 Nov_.
+
+## Campaign 2 (planned): restaurant owners
+Separate ad set and video for restaurants (DineFlow restaurant management).

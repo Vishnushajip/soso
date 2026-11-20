@@ -18,6 +18,8 @@ Website: https://dineflowone.in/
   https://www.instagram.com/_vishnu.tech/, which Meta requires). The old ad
   `120248134240210658` is PAUSED. Swap method: Meta creatives are immutable, so add a
   new ad to the ad set, then pause the old one.
+- **20 Nov: lifetime budget lowered ₹600 → ₹535** to fit the ₹640 prepaid balance
+  (₹535 + 18% GST ≈ ₹631). Verified live.
 
 ## Campaign 1 v1 (WRONG POST, paused, ₹0 spent; archive staged as an Ads Manager draft)
 | Level | Name | ID |

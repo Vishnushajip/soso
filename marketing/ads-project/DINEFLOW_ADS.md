@@ -41,5 +41,22 @@ Website: https://dineflowone.in/
   a duplicate empty-caption Reel `18136419170496807` exists. Recommend editing and deleting.
 - Results: _to fill after 24 Nov_.
 
+### Campaign 1 v2 final results (as of 3 Dec 2026)
+- Spent ₹532.76 of ₹535. Reach 7,934, impressions 11,161, CPM ₹47.73.
+- **46 Instagram DM conversations started at ₹11.58 each.** Instagram-only, Kerala, DM button worked.
+
+## Campaign 3: Gift sellers, Malayalam video (launched 3 Dec 2026)
+| Level | Name | ID |
+|---|---|---|
+| Campaign | DineFlow \| Gift Sellers \| Kerala \| DM \| Rs400 | `120248326521520658` |
+| Ad set | Kerala \| IG only \| 20+ (20-45) \| A+ \| DM | `120248326521910658` |
+| Ad | Reel \| Gift business Malayalam \| DM STORE | `120248326524040658` |
+- Boosted IG post `18141100339656429` (Malayalam: "Gift business ചെയ്യുന്നുണ്ടോ? DM-ൽ order എടുത്തോ?" ... DM "STORE" to launch a website).
+- Same setup as Campaign 1: Engagement → Instagram DM conversations, Kerala region 1733,
+  **Instagram only** (Feed, Stories, Reels, Explore), age 20+ / suggested 20–45, Advantage+.
+- **Lifetime budget ₹400**, 3 Dec 18:00 → 6 Dec 18:00 IST (about ₹133/day).
+  With 18% GST the balance needs about ₹472.
+- Status at launch: ACTIVE, ad IN_PROCESS, no errors. Results: _to fill after 6 Dec_.
+
 ## Campaign 2 (planned): restaurant owners
 Separate ad set and video for restaurants (DineFlow restaurant management).
